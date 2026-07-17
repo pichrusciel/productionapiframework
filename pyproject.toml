@@ -1,0 +1,36 @@
+[project]
+name = "productionapiframework"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Piotr", email = "piotr.chrusciel@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.139.0",
+    "langchain>=1.3.13",
+    "langchain-anthropic>=1.4.8",
+    "langchain-core>=1.4.9",
+    "langchain-openai>=1.3.5",
+    "langgraph>=1.2.9",
+    "langsmith>=0.10.3",
+    "pydantic-settings>=2.14.2",
+    "python-dotenv>=1.2.2",
+    "slowapi>=0.1.10",
+    "uvicorn>=0.51.0",
+]
+
+[project.scripts]
+#productionapiframework = "productionapiframework:main"
+productionapiframework = "productionapiframework.app.main:main"
+
+[build-system]
+requires = ["uv_build>=0.11.8,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.1.1",
+]
